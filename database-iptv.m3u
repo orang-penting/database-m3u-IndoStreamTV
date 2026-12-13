@@ -1,3 +1,14 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="01" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT61P6FXBu1CxPoUGPXnxBx6VaUzyHb5Y0d-A&s" group-title="Entertainment",rcti
-https://astatv.karaa.web.id/api/s/6.m3u8
+{
+ "drm": "none",
+ "hls": "https://astatv.karaa.web.id/api/s/6.m3u8",
+ "id": "6",
+ "ms": 4,
+ "name": "RCTI",
+ "ok": true,
+ "playable": true,
+ "reason": null,
+ "route": "server",
+ "sample": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-I",
+ "status": 200,
+ "type": "hls"
+}
