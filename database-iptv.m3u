@@ -1,3 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="01" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT61P6FXBu1CxPoUGPXnxBx6VaUzyHb5Y0d-A&s" group-title="Entertainment",rcti
+#EXTINF:-1 tvg-id="RCTI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV1HNOmPCVeyUaXyeOzDRQJP5ujgZUbjxxeg&s" group-title="Entertainment",rcti
 https://astatv.karaa.web.id/api/s/6.m3u8
+#EXTM3U
+#EXTINF:-1 tvg-id="MNCTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn_m-kHbR4GUgxnOAwMzXDpExn-AN2iFhA1Q&s" group-title="Entertainment",mnctv
+https://astatv.karaa.web.id/api/s/9.m3u8
